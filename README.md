@@ -21,4 +21,4 @@ A tiny project for practicing the pull request workflow end to end.
 
 ## Note
 
-This repo exists to practce opening your first pull request. Feel free to break things.
+This repo exists to practice opening your first pull request. Feel free to break things.
